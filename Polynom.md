@@ -38,7 +38,8 @@ returns true if the Polynom's size is 0.
 
 ### root(double x0, double x1, double eps)
 return the cutting with the X axis.
-x0 must be smaller than x1 or else the function return an error.
+x0 must be smaller than x1 or else the function returns an error.
+if there is no cutting with the X axis the function returns an error.
 
 ### copy()
 returns a function(type of Polynom) that is a copy of this Polynom
