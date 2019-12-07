@@ -13,13 +13,13 @@ the power must be positive, if the power isn't positive the constructor return a
 returns the comparator.
 
 ### get_coefficient()
-return the coefficient.
+returns the coefficient.
 
 ### get_power()
 returns the power.
 
 ### derivative()
-update the Monom to be his derivative.
+updates the Monom to be his derivative.
 
 ### f(double x)
 returns the value of the Monom in the given x.
@@ -28,16 +28,16 @@ returns the value of the Monom in the given x.
 returns true if the Monom is the zero Monom(if the coefficient is 0).
 
 ### add(Monom m)
-update the monom to be this monom +m. work only if m has the same power else return error.
+updates the monom to be this monom +m. work only if m has the same power else return error.
 
 ### multipy(Monom d) 
-update the monom to be this monom *d.
+updates the monom to be this monom *d.
 
 ### toString()
-return a string that represents the Monom.
+returns a string that represents the Monom.
 
 ### equals(Object m1)
-return true if the object is equal to the monom.
+returns true if the object is equal to the monom.
 the objects that can be equals are functions(monom,polynom or complexFunction).else the function return false.
 if the object is monom it needs to be with the same value in the variable.
 if the object is Polynom it needs to has only one monom that should be equal to this monom.
