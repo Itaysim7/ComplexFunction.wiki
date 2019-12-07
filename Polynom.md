@@ -31,7 +31,7 @@ updates the Polynom to be this Polynom * p1.
 (polynom_able is a polynom that has all the operation functions)
 
 ### equals(Object p)
-returns true if the object is equal to the Polynom. the objects that can be equals are functions(monom,polynom or complexFunction).else the function return false. if the object is Polynom then all the monoms in his arraylist must be equals. if the object is Monom the this Polynom needs to has only one monom that should be equal to the given monom. if the object is CompexFunction the test will be by f(x) in range of number and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but its all we have.
+returns true if the object is equal to the Polynom. the objects that can be equals are functions(monom,polynom or complexFunction).else the function return false. if the object is Polynom then all the monoms in his arraylist must be equals. if the object is Monom the this Polynom needs to has only one monom that should be equal to the given monom. if the object is CompexFunction the test will be by f(x) in range of number and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but it covers most cases.
 
 ### isZero()
 returns true if the Polynom's size is 0.
