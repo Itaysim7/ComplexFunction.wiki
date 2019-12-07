@@ -13,6 +13,33 @@ Operation op.
 
 *the string operation must be plus, mul, div, max, min or comp.
 
-#functions
+# functions
 ***
+### f(double x)
+returns the value in the given x.
+
+### copy()
+returns a function(type of ComplexFunction) that is a copy of this ComplexFunction
+
+### initFromString(string s)
+returns a function (type of ComplexFunction) that represnts the given string.
+
+### function for any operation (but none and error)
+for example plus(function f1).
+put this Complex function in the left function,the function that we receive in the right function and update to be plus(in this case).
+
+### left()
+returns the left function.
+
+### right()
+returns the right function.
+
+### getOp()
+returns the operation.
+
+### equals(Object o)
+eturns true if the object is equal to the ComplexFunction. the objects that can be equals are functions(monom,polynom or complexFunction).the test will be by f(x) in range of number and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but it is all we have.
+
+### toString()
+returns a string that represents this ComplexFunction
 
