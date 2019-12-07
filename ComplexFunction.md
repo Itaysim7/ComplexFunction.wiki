@@ -24,6 +24,8 @@ returns a function(type of ComplexFunction) that is a copy of this ComplexFuncti
 
 ### initFromString(string s)
 returns a function (type of ComplexFunction) that represnts the given string.
+The function use the constructor by string,that check if the structure of the parenthesis and comma in the string is legal and than divide the string to 3 part In recursion : Operation, left function, right function.The function divide the left and the right function by the first place in the string that the number of comma is equals to the number of the open parenthesis (diffrent from 0).
+
 
 ### function for any operation (but none and error)
 for example plus(function f1).
