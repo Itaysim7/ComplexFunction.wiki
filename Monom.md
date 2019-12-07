@@ -41,7 +41,7 @@ returns true if the object is equal to the monom.
 the objects that can be equals are functions(monom,polynom or complexFunction).else the function return false.
 if the object is monom it needs to be with the same value in the variables.
 if the object is Polynom it needs to has only one monom that should be equal to this monom.
-if the object is ComplexFunction the test will be by f(x) in range of numbers and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but its all we have.
+if the object is ComplexFunction the test will be by f(x) in range of numbers and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but it covers most cases.
 
 ### initFromString(String s)
 returns a function (type of monom) that represnts the given string.
