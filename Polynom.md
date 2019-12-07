@@ -2,10 +2,10 @@ its only variable is an arraylist of Monoms.
 
 # Constructors
 ***
-1. an empty constructor.(crate an empty arraylist)
+1. an empty constructor.(creates an empty arraylist)
 2. a String constructor that gets a string like ax^b+cx^d-ex^f (a,b,c,d,e and f are parameter).
 
-(the power must be positive,or else the function return an error)
+(the power must be positive,or else the function returns an error)
 
 # functions
 ***
@@ -37,7 +37,7 @@ returns true if the object is equal to the Polynom. the objects that can be equa
 returns true if the Polynom's size is 0.
 
 ### root(double x0, double x1, double eps)
-return the cutting with the X axis.
+returns the cutting with the X axis.
 x0 must be smaller than x1 or else the function returns an error.
 if there is no cutting with the X axis the function returns an error.
 
