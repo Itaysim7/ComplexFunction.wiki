@@ -39,7 +39,7 @@ returns the right function.
 returns the operation.
 
 ### equals(Object o)
-returns true if the object is equal to the ComplexFunction. the objects that can be equals are functions(monom,polynom or complexFunction).the test will be by f(x) in range of numbers and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but it is all we have.
+returns true if the object is equal to the ComplexFunction. the objects that can be equals are functions(monom,polynom or complexFunction).the test will be by f(x) in range of numbers and in random numbers, if all the value are equal the function return true. this test is not a 100% sure, but it covers most cases.
 
 ### toString()
 returns a string that represents this ComplexFunction
