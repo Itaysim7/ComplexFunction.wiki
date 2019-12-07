@@ -17,6 +17,7 @@ Operation op.
 ***
 ### f(double x)
 returns the value in the given x.
+in case of divide in 0 the function returns an error.
 
 ### copy()
 returns a function(type of ComplexFunction) that is a copy of this ComplexFunction
@@ -26,7 +27,7 @@ returns a function (type of ComplexFunction) that represnts the given string.
 
 ### function for any operation (but none and error)
 for example plus(function f1).
-put this Complex function in the left function,the function that we receive in the right function and update to be plus(in this case).
+put this Complex function in the left function,the function that we receive in the right function and update the operation to be plus(in this case).
 
 ### left()
 returns the left function.
