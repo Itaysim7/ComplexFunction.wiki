@@ -7,7 +7,7 @@ its only variable is an arraylist of Monoms.
 
 (the power must be positive,or else the function return an error)
 
-#functions
+# functions
 ***
 ### f(double x)
 returns the value of the polynom in the given x.
