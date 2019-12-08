@@ -17,7 +17,6 @@ Operation op.
 ***
 ### f(double x)
 returns the value in the given x.
-in case of divide in 0 the function returns an error.
 
 ### copy()
 returns a function(type of ComplexFunction) that is a copy of this ComplexFunction
