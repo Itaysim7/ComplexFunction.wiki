@@ -20,6 +20,6 @@ represnts the name of file, the json file is the file with all the parameters fo
 be include : int width, int height, Range rx, Range ry, int resolution.This function uses the class graph that includes these parameters. 
 Note : that if the file id not readable or in wrong format אhe function uses default values.
 
-## in addition, this class has all the functions that a collection in java has.
+![example for draw: ](![WhatsApp Image 2019-12-11 at 18 48 02](https://user-images.githubusercontent.com/46937549/70642623-345db180-1c48-11ea-9973-973aa1abedce.jpeg))
 
-![example for draw: (draws the functions, and prints the functions he drew)](![WhatsApp Image 2019-12-11 at 18 48 02](https://user-images.githubusercontent.com/46937549/70642623-345db180-1c48-11ea-9973-973aa1abedce.jpeg))
+## in addition, this class has all the functions that a collection in java has.
