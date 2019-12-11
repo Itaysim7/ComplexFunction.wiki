@@ -18,3 +18,5 @@ draws the functions which is given by these variables.
 takes the needed variables from the json file(int width, int height, Range rx, Range ry, int resolution) and draws the functions.
 
 ## in addition, this class has all the functions that a collection in java has.
+
+![](C:\Users\lilac\Downloads\WhatsApp Image 2019-12-11 at 18.48.02.jpeg)
