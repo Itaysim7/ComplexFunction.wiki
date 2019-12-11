@@ -1,6 +1,5 @@
 its only variable is an arraylist of functions.
 
-
 # functions
 ***
 ### initFromFile(String file)
@@ -19,4 +18,4 @@ takes the needed variables from the json file(int width, int height, Range rx, R
 
 ## in addition, this class has all the functions that a collection in java has.
 
-![](C:\Users\lilac\Downloads\WhatsApp Image 2019-12-11 at 18.48.02.jpeg)
+![example for draw: (draws the functions, and prints the functions he drew)](![WhatsApp Image 2019-12-11 at 18 48 02](https://user-images.githubusercontent.com/46937549/70642623-345db180-1c48-11ea-9973-973aa1abedce.jpeg))
