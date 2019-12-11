@@ -14,7 +14,8 @@ Operation op.
 
 4. Constructor that gets string such as operation(left,right) or a string of polynom.
 
-*the string operation must be plus, mul, div, max, min or comp.
+*the operation must be plus, mul, div, max, min or comp.
+if the operation is none so the right function must be null.
 
 # functions
 ***
