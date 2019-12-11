@@ -6,10 +6,13 @@ Operation op.
 
 # constructors
 ***
-1.a constructor that gets two function and an operation (enum)
-2.a constructor that gets two function and a string operation.
-3.a constructor that gets one function(puts this function in the right function, the left function is null, and the operation is none).
-4.a constructor that gets string such as operation(left,right) or a string of polynom.
+1. Constructor that gets two function and an operation (enum)
+
+2. Constructor that gets two function and a string operation.
+
+3. Constructor that gets one function(puts this function in the right function, the left function is null, and the operation is none).
+
+4. Constructor that gets string such as operation(left,right) or a string of polynom.
 
 *the string operation must be plus, mul, div, max, min or comp.
 
